@@ -3,7 +3,7 @@
 ## Student Registration CRUD Application
 
 This document describes the AWS deployment of the **Student Registration
-CRUD application** in this repository using a two-tier application
+CRUD application** in this repository using a three-tier application
 architecture with a private MariaDB database.
 
 **Repository:** https://github.com/Shripad191/CRUD-operations
@@ -765,7 +765,7 @@ VITE_API_URL=/api
 ```
 
 allows the browser to send requests to the same ALB host while the ALB
-routes `/api/*` to the backend target group. citeturn8view0
+routes `/api/*` to the backend target group.
 
 This avoids hard-coding the private backend EC2 address into the
 browser.
@@ -1181,7 +1181,7 @@ VITE_API_URL=/api
 ```
 
 The repository's API service constructs requests using this variable,
-for example `/users`, `/register`, and `/users/<id>`. citeturn8view0
+for example `/users`, `/register`, and `/users/<id>`. 
 
 ------------------------------------------------------------------------
 
